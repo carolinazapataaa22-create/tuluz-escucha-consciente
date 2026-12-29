@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#596747">
+  <meta name="description" content="TULUZ – Escucha Consciente. Un espacio para escucharte, comprenderte y volver a vos.">
+  <title>TULUZ – Escucha Consciente</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icons/icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#inicio" aria-label="TULUZ, inicio"><span class="brand-mark">✦</span><span>TULUZ<small>ESCUCHA CONSCIENTE</small></span></a>
+    <nav aria-label="Navegación principal">
+      <a href="#carolina">Carolina</a><a href="#proposito">Propósito</a><a href="#sesiones">Sesiones</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow">UN ESPACIO PARA VOS</p>
+        <h1>Hay momentos en los que lo que más necesitamos es <em>ser escuchados.</em></h1>
+        <p class="lead">Un espacio de escucha consciente, comprensión y reflexión. Sin juicios, sin apuros.</p>
+        <a class="button" href="https://wa.me/5491136248844?text=Hola%20Carolina%2C%20quiero%20conocer%20el%20espacio%20de%20escucha%20consciente." target="_blank" rel="noopener">Necesito hablar con Carolina <span>↗</span></a>
+        <p class="micro">Tu voz importa. Tu historia también.</p>
+      </div>
+      <div class="hero-art" role="img" aria-label="Luz cálida atravesando un bosque"><div class="sun"></div><div class="art-caption">Volver a escucharte<br>también es volver a vos.</div></div>
+    </section>
+
+    <section class="intro section" id="carolina">
+      <div class="portrait-wrap"><img class="portrait-photo" src="./images/carolina.webp" alt="Carolina, creadora de TULUZ – Escucha Consciente"></div>
+      <div class="section-copy">
+        <p class="eyebrow">QUIÉN TE ACOMPAÑA</p>
+        <h2>Hola, soy <em>Carolina.</em></h2>
+        <p>Siento que Dios me dio el don de la escucha, la comprensión y el discernimiento para identificar patrones repetitivos que muchas veces no logramos ver en nuestras propias vidas.</p>
+        <p>Mi propósito es acompañarte a través de la palabra y la escucha.</p>
+        <p class="signature">Con respeto, presencia y sin juicios.</p>
+      </div>
+    </section>
+
+    <section class="purpose section" id="proposito">
+      <p class="eyebrow">EL CORAZÓN DE TULUZ</p>
+      <h2>Un lugar donde tu historia <em>tiene espacio.</em></h2>
+      <p class="purpose-text">A veces necesitamos poner en palabras lo que sentimos, mirar nuestra historia desde otra perspectiva y reconocer aquello que se repite. No para juzgarnos, sino para comprendernos con más amor y conciencia.</p>
+      <div class="values">
+        <article><span>01</span><h3>Escucha</h3><p>Un espacio para expresarte con libertad y sentirte escuchado/a.</p></article>
+        <article><span>02</span><h3>Comprensión</h3><p>Explorar tus vivencias y patrones con respeto y apertura.</p></article>
+        <article><span>03</span><h3>Conciencia</h3><p>Encontrar nuevas preguntas y perspectivas para tu camino.</p></article>
+      </div>
+    </section>
+
+    <section class="sessions section" id="sesiones">
+      <div class="section-copy">
+        <p class="eyebrow">TU ESPACIO DE ESCUCHA</p>
+        <h2>¿Necesitás hablar?</h2>
+        <p>Podés solicitar un encuentro conmigo. Completá estos datos y se abrirá WhatsApp con tu mensaje listo para enviar.</p>
+        <p class="note">La solicitud no confirma automáticamente un turno. Coordinaremos día, horario y modalidad por WhatsApp.</p>
+      </div>
+      <form id="session-form" class="session-form">
+        <label for="name">¿Cómo te llamás?</label>
+        <input id="name" name="name" autocomplete="name" required placeholder="Tu nombre">
+        <label for="modality">¿Cómo preferís conversar?</label>
+        <select id="modality" name="modality"><option>Por llamada</option><option>Por videollamada</option><option>Por mensajes</option><option>Quisiera conversarlo</option></select>
+        <label for="message">¿Querés contarme brevemente qué necesitás?</label>
+        <textarea id="message" name="message" rows="4" placeholder="Podés dejar este espacio en blanco si preferís."></textarea>
+        <button class="button" type="submit">Solicitar una sesión <span>↗</span></button>
+        <small>Tus respuestas se envían a través de WhatsApp cuando tocás el botón.</small>
+      </form>
+    </section>
+
+    <section class="closing">
+      <p class="eyebrow">TULUZ – ESCUCHA CONSCIENTE</p>
+      <h2>Tu voz importa.<br><em>Tu historia también.</em></h2>
+      <a class="button button-light" href="https://wa.me/5491136248844?text=Hola%20Carolina%2C%20quiero%20hablar%20con%20vos." target="_blank" rel="noopener">Escribirle a Carolina ↗</a>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> TULUZ – Escucha Consciente</span><a href="https://wa.me/5491136248844" target="_blank" rel="noopener">WhatsApp +54 9 11 3624 8844</a></footer>
+  <script src="./app.js"></script>
+</body>
+</html>

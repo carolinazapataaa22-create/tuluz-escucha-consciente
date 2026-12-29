@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "TULUZ – Escucha Consciente",
+  "short_name": "TULUZ",
+  "description": "Un espacio para escucharte, comprenderte y volver a vos.",
+  "lang": "es-AR",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f1e8",
+  "theme_color": "#596747",
+  "icons": [
+    {"src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}

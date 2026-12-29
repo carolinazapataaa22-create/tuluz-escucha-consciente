@@ -1,0 +1,17 @@
+TULUZ – Escucha Consciente (versión inicial)
+
+ARCHIVOS
+- index.html: contenido de la aplicación
+- styles.css: diseño y colores
+- app.js: formulario que prepara un mensaje de WhatsApp
+- manifest.json + service-worker.js: instalación PWA y caché básica
+- icons/: iconos de la aplicación
+
+ANTES DE PUBLICAR
+1. La fotografía de Carolina ya está incorporada en images/carolina.webp.
+2. Revisar textos, modalidad de sesiones, horarios, límites del servicio y privacidad.
+3. El formulario abre WhatsApp; no guarda datos en una base de datos ni confirma turnos automáticamente.
+
+PUBLICACIÓN
+Se puede publicar gratis con GitHub Pages usando un repositorio público y HTTPS.
+No subas datos privados ni información de clientes al repositorio.
